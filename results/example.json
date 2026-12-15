@@ -1,0 +1,2226 @@
+{
+  "edd": {
+    "base": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 27
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 19,
+          "start": 35,
+          "end": 48
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 22,
+          "start": 22,
+          "end": 55
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 2,
+          "setupStart": 27,
+          "start": 43,
+          "end": 66
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 0,
+          "setupStart": 55,
+          "start": 55,
+          "end": 68
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 48,
+          "start": 58,
+          "end": 94
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 2,
+          "setupStart": 66,
+          "start": 66,
+          "end": 91
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 68,
+          "start": 68,
+          "end": 97
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 1,
+          "setupStart": 94,
+          "start": 101,
+          "end": 118
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 91,
+          "start": 104,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 0,
+          "setupStart": 97,
+          "start": 104,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 1,
+          "setupStart": 118,
+          "start": 130,
+          "end": 150
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 2,
+          "setupStart": 140,
+          "start": 148,
+          "end": 175
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 0,
+          "setupStart": 140,
+          "start": 151,
+          "end": 165
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 1,
+          "setupStart": 150,
+          "start": 159,
+          "end": 186
+        }
+      ],
+      "metrics": {
+        "tardiness": 1,
+        "weightedTardiness": 1,
+        "lateCount": 1,
+        "setupTime": 109,
+        "makespan": 186,
+        "remaining": 17
+      },
+      "history": []
+    },
+    "plan": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 22,
+          "start": 22,
+          "end": 49
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 2,
+          "setupStart": 49,
+          "start": 49,
+          "end": 62
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 19,
+          "start": 19,
+          "end": 52
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 23
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 23,
+          "start": 23,
+          "end": 36
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 62,
+          "start": 71,
+          "end": 107
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 52,
+          "start": 52,
+          "end": 81
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 36,
+          "start": 46,
+          "end": 82
+        },
+        {
+          "job": {
+            "id": "U01",
+            "product": "C",
+            "priority": 3,
+            "release": 70,
+            "duration": 23,
+            "due": 125
+          },
+          "machine": 0,
+          "setupStart": 81,
+          "start": 97,
+          "end": 120
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 1,
+          "setupStart": 82,
+          "start": 98,
+          "end": 123
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 2,
+          "setupStart": 107,
+          "start": 119,
+          "end": 136
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 0,
+          "setupStart": 120,
+          "start": 135,
+          "end": 171
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 1,
+          "setupStart": 123,
+          "start": 133,
+          "end": 153
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 2,
+          "setupStart": 136,
+          "start": 147,
+          "end": 174
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 1,
+          "setupStart": 153,
+          "start": 169,
+          "end": 183
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 0,
+          "setupStart": 171,
+          "start": 179,
+          "end": 206
+        }
+      ],
+      "metrics": {
+        "tardiness": 27,
+        "weightedTardiness": 33,
+        "lateCount": 2,
+        "setupTime": 123,
+        "makespan": 206,
+        "remaining": 8
+      },
+      "history": []
+    },
+    "urgentEnd": 120
+  },
+  "fuzzy": {
+    "base": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 0,
+          "setupStart": 46,
+          "start": 46,
+          "end": 59
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 27
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 59,
+          "start": 59,
+          "end": 95
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 1,
+          "setupStart": 37,
+          "start": 53,
+          "end": 78
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 0,
+          "setupStart": 59,
+          "start": 59,
+          "end": 95
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 1,
+          "setupStart": 78,
+          "start": 78,
+          "end": 105
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 95,
+          "start": 103,
+          "end": 116
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 95,
+          "start": 95,
+          "end": 128
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 105,
+          "start": 105,
+          "end": 128
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 2,
+          "setupStart": 116,
+          "start": 131,
+          "end": 167
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 128,
+          "start": 128,
+          "end": 147
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 1,
+          "setupStart": 128,
+          "start": 141,
+          "end": 168
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 0,
+          "setupStart": 147,
+          "start": 147,
+          "end": 167
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 2,
+          "setupStart": 167,
+          "start": 167,
+          "end": 184
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 1,
+          "setupStart": 168,
+          "start": 176,
+          "end": 190
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 167,
+          "start": 167,
+          "end": 196
+        }
+      ],
+      "metrics": {
+        "tardiness": 216,
+        "weightedTardiness": 281,
+        "lateCount": 8,
+        "setupTime": 60,
+        "makespan": 196,
+        "remaining": 17
+      },
+      "history": []
+    },
+    "plan": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 22,
+          "start": 22,
+          "end": 49
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 2,
+          "setupStart": 49,
+          "start": 49,
+          "end": 62
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 19,
+          "start": 19,
+          "end": 52
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 23
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 23,
+          "start": 23,
+          "end": 36
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 62,
+          "start": 71,
+          "end": 107
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 52,
+          "start": 52,
+          "end": 81
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 36,
+          "start": 46,
+          "end": 82
+        },
+        {
+          "job": {
+            "id": "U01",
+            "product": "C",
+            "priority": 3,
+            "release": 70,
+            "duration": 23,
+            "due": 125
+          },
+          "machine": 0,
+          "setupStart": 81,
+          "start": 97,
+          "end": 120
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 1,
+          "setupStart": 82,
+          "start": 98,
+          "end": 123
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 2,
+          "setupStart": 107,
+          "start": 115,
+          "end": 142
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 0,
+          "setupStart": 120,
+          "start": 135,
+          "end": 171
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 1,
+          "setupStart": 123,
+          "start": 138,
+          "end": 155
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 2,
+          "setupStart": 142,
+          "start": 155,
+          "end": 182
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 1,
+          "setupStart": 155,
+          "start": 167,
+          "end": 187
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 0,
+          "setupStart": 171,
+          "start": 182,
+          "end": 196
+        }
+      ],
+      "metrics": {
+        "tardiness": 33,
+        "weightedTardiness": 39,
+        "lateCount": 3,
+        "setupTime": 125,
+        "makespan": 196,
+        "remaining": 8
+      },
+      "history": []
+    },
+    "urgentEnd": 120
+  },
+  "ga": {
+    "base": {
+      "operations": [
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 29
+        },
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 0,
+          "setupStart": 29,
+          "start": 29,
+          "end": 51
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 27
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 19,
+          "start": 19,
+          "end": 55
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 51,
+          "start": 51,
+          "end": 84
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 2,
+          "setupStart": 27,
+          "start": 43,
+          "end": 66
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 0,
+          "setupStart": 84,
+          "start": 84,
+          "end": 97
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 55,
+          "start": 71,
+          "end": 84
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 2,
+          "setupStart": 66,
+          "start": 66,
+          "end": 91
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 1,
+          "setupStart": 84,
+          "start": 94,
+          "end": 114
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 91,
+          "start": 104,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 0,
+          "setupStart": 97,
+          "start": 104,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 1,
+          "setupStart": 114,
+          "start": 121,
+          "end": 138
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 2,
+          "setupStart": 140,
+          "start": 148,
+          "end": 175
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 0,
+          "setupStart": 140,
+          "start": 151,
+          "end": 165
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 1,
+          "setupStart": 138,
+          "start": 146,
+          "end": 173
+        }
+      ],
+      "metrics": {
+        "tardiness": 0,
+        "weightedTardiness": 0,
+        "lateCount": 0,
+        "setupTime": 96,
+        "makespan": 175,
+        "remaining": 17
+      },
+      "history": [
+        135.6,
+        135.6,
+        135.6,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        125.4,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5,
+        113.5
+      ]
+    },
+    "plan": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 22,
+          "start": 22,
+          "end": 49
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 2,
+          "setupStart": 49,
+          "start": 49,
+          "end": 62
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 19,
+          "start": 19,
+          "end": 52
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 23
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 23,
+          "start": 23,
+          "end": 36
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 62,
+          "start": 71,
+          "end": 107
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 52,
+          "start": 52,
+          "end": 81
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 36,
+          "start": 46,
+          "end": 82
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 2,
+          "setupStart": 107,
+          "start": 115,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "U01",
+            "product": "C",
+            "priority": 3,
+            "release": 70,
+            "duration": 23,
+            "due": 125
+          },
+          "machine": 0,
+          "setupStart": 81,
+          "start": 97,
+          "end": 120
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 0,
+          "setupStart": 120,
+          "start": 135,
+          "end": 152
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 1,
+          "setupStart": 82,
+          "start": 89,
+          "end": 125
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 2,
+          "setupStart": 140,
+          "start": 150,
+          "end": 170
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 1,
+          "setupStart": 125,
+          "start": 136,
+          "end": 163
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 0,
+          "setupStart": 152,
+          "start": 160,
+          "end": 187
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 1,
+          "setupStart": 163,
+          "start": 163,
+          "end": 177
+        }
+      ],
+      "metrics": {
+        "tardiness": 2,
+        "weightedTardiness": 2,
+        "lateCount": 1,
+        "setupTime": 94,
+        "makespan": 187,
+        "remaining": 8
+      },
+      "history": [
+        407.6,
+        407.6,
+        407.6,
+        407.6,
+        386.9,
+        386.9,
+        329.9,
+        283.6,
+        252.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7,
+        128.7
+      ]
+    },
+    "urgentEnd": 120
+  },
+  "hybrid": {
+    "base": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 22,
+          "start": 22,
+          "end": 49
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 2,
+          "setupStart": 49,
+          "start": 49,
+          "end": 62
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 19,
+          "start": 19,
+          "end": 52
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 23
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 23,
+          "start": 23,
+          "end": 36
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 62,
+          "start": 71,
+          "end": 107
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 2,
+          "setupStart": 107,
+          "start": 115,
+          "end": 140
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 52,
+          "start": 52,
+          "end": 81
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 0,
+          "setupStart": 81,
+          "start": 88,
+          "end": 105
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 36,
+          "start": 46,
+          "end": 82
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 0,
+          "setupStart": 105,
+          "start": 105,
+          "end": 141
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 1,
+          "setupStart": 82,
+          "start": 82,
+          "end": 102
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 2,
+          "setupStart": 140,
+          "start": 140,
+          "end": 167
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 0,
+          "setupStart": 141,
+          "start": 149,
+          "end": 176
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 2,
+          "setupStart": 167,
+          "start": 167,
+          "end": 181
+        }
+      ],
+      "metrics": {
+        "tardiness": 0,
+        "weightedTardiness": 0,
+        "lateCount": 0,
+        "setupTime": 42,
+        "makespan": 181,
+        "remaining": 17
+      },
+      "history": [
+        145.90690733333332,
+        145.90690733333332,
+        145.90690733333332,
+        145.90690733333332,
+        127.50032333333334,
+        118.38185933333334,
+        118.38185933333334,
+        99.97022466666667,
+        99.97022466666667,
+        99.97022466666667,
+        99.97022466666667,
+        98.576202,
+        98.576202,
+        98.576202,
+        98.576202,
+        98.576202,
+        88.248234,
+        88.248234,
+        88.248234,
+        88.248234,
+        87.97215733333333,
+        87.97215733333333,
+        71.46336000000001,
+        71.46336000000001,
+        71.46336,
+        70.78069333333333,
+        70.46079666666667,
+        70.46079666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667,
+        69.95583666666667
+      ]
+    },
+    "plan": {
+      "operations": [
+        {
+          "job": {
+            "id": "J04",
+            "product": "B",
+            "priority": 3,
+            "duration": 22,
+            "release": 0,
+            "due": 76
+          },
+          "machine": 2,
+          "setupStart": 0,
+          "start": 0,
+          "end": 22
+        },
+        {
+          "job": {
+            "id": "J01",
+            "product": "B",
+            "priority": 1,
+            "duration": 19,
+            "release": 0,
+            "due": 86
+          },
+          "machine": 0,
+          "setupStart": 0,
+          "start": 0,
+          "end": 19
+        },
+        {
+          "job": {
+            "id": "J05",
+            "product": "B",
+            "priority": 3,
+            "duration": 27,
+            "release": 0,
+            "due": 91
+          },
+          "machine": 2,
+          "setupStart": 22,
+          "start": 22,
+          "end": 49
+        },
+        {
+          "job": {
+            "id": "J13",
+            "product": "B",
+            "priority": 3,
+            "duration": 13,
+            "release": 46,
+            "due": 120
+          },
+          "machine": 2,
+          "setupStart": 49,
+          "start": 49,
+          "end": 62
+        },
+        {
+          "job": {
+            "id": "J10",
+            "product": "B",
+            "priority": 2,
+            "duration": 33,
+            "release": 1,
+            "due": 106
+          },
+          "machine": 0,
+          "setupStart": 19,
+          "start": 19,
+          "end": 52
+        },
+        {
+          "job": {
+            "id": "J02",
+            "product": "C",
+            "priority": 2,
+            "duration": 23,
+            "release": 0,
+            "due": 112
+          },
+          "machine": 1,
+          "setupStart": 0,
+          "start": 0,
+          "end": 23
+        },
+        {
+          "job": {
+            "id": "J15",
+            "product": "C",
+            "priority": 2,
+            "duration": 13,
+            "release": 14,
+            "due": 91
+          },
+          "machine": 1,
+          "setupStart": 23,
+          "start": 23,
+          "end": 36
+        },
+        {
+          "job": {
+            "id": "J09",
+            "product": "A",
+            "priority": 3,
+            "duration": 36,
+            "release": 59,
+            "due": 161
+          },
+          "machine": 2,
+          "setupStart": 62,
+          "start": 71,
+          "end": 107
+        },
+        {
+          "job": {
+            "id": "J03",
+            "product": "B",
+            "priority": 1,
+            "duration": 29,
+            "release": 0,
+            "due": 141
+          },
+          "machine": 0,
+          "setupStart": 52,
+          "start": 52,
+          "end": 81
+        },
+        {
+          "job": {
+            "id": "J11",
+            "product": "B",
+            "priority": 3,
+            "duration": 36,
+            "release": 13,
+            "due": 139
+          },
+          "machine": 1,
+          "setupStart": 36,
+          "start": 46,
+          "end": 82
+        },
+        {
+          "job": {
+            "id": "J12",
+            "product": "C",
+            "priority": 3,
+            "duration": 25,
+            "release": 37,
+            "due": 140
+          },
+          "machine": 1,
+          "setupStart": 82,
+          "start": 98,
+          "end": 123
+        },
+        {
+          "job": {
+            "id": "U01",
+            "product": "C",
+            "priority": 3,
+            "release": 70,
+            "duration": 23,
+            "due": 125
+          },
+          "machine": 0,
+          "setupStart": 81,
+          "start": 97,
+          "end": 120
+        },
+        {
+          "job": {
+            "id": "J17",
+            "product": "C",
+            "priority": 3,
+            "duration": 27,
+            "release": 60,
+            "due": 182
+          },
+          "machine": 1,
+          "setupStart": 123,
+          "start": 123,
+          "end": 150
+        },
+        {
+          "job": {
+            "id": "J06",
+            "product": "B",
+            "priority": 1,
+            "duration": 20,
+            "release": 69,
+            "due": 172
+          },
+          "machine": 0,
+          "setupStart": 120,
+          "start": 130,
+          "end": 150
+        },
+        {
+          "job": {
+            "id": "J07",
+            "product": "D",
+            "priority": 1,
+            "duration": 17,
+            "release": 48,
+            "due": 155
+          },
+          "machine": 2,
+          "setupStart": 107,
+          "start": 119,
+          "end": 136
+        },
+        {
+          "job": {
+            "id": "J14",
+            "product": "A",
+            "priority": 1,
+            "duration": 27,
+            "release": 78,
+            "due": 185
+          },
+          "machine": 0,
+          "setupStart": 150,
+          "start": 159,
+          "end": 186
+        },
+        {
+          "job": {
+            "id": "J08",
+            "product": "D",
+            "priority": 2,
+            "duration": 36,
+            "release": 33,
+            "due": 165
+          },
+          "machine": 2,
+          "setupStart": 136,
+          "start": 136,
+          "end": 172
+        },
+        {
+          "job": {
+            "id": "J16",
+            "product": "C",
+            "priority": 1,
+            "duration": 14,
+            "release": 74,
+            "due": 184
+          },
+          "machine": 1,
+          "setupStart": 150,
+          "start": 150,
+          "end": 164
+        }
+      ],
+      "metrics": {
+        "tardiness": 8,
+        "weightedTardiness": 15,
+        "lateCount": 2,
+        "setupTime": 82,
+        "makespan": 186,
+        "remaining": 8
+      },
+      "history": [
+        414.366956,
+        414.366956,
+        404.03768933333333,
+        227.12046266666667,
+        227.12046266666667,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998,
+        227.04489999999998
+      ]
+    },
+    "urgentEnd": 120
+  }
+}

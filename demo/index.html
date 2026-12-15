@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Планирование производственных заказов</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="shell header"><span class="mark" aria-hidden="true">≋</span><span>Планирование производства</span></div></header>
+  <main class="shell">
+    <div class="intro"><h1>Расписание заказов</h1><p>Три станка, время переналадки и сроки выполнения. Сравните методы и проверьте, как на план влияет новый заказ.</p></div>
+    <div class="layout">
+      <aside class="card settings">
+        <h2>Исходный план</h2>
+        <label>Загрузка<select id="scenario"><option value="0">Обычная · 12 заказов</option><option value="1" selected>Повышенная · 17 заказов</option><option value="2">Высокая · 22 заказа</option></select></label>
+        <label>Метод<select id="method"><option value="hybrid">Нечёткая логика + ГА</option><option value="ga">Генетический алгоритм</option><option value="fuzzy">Нечёткий приоритет</option><option value="edd">По ближайшему сроку (EDD)</option></select></label>
+        <button id="reset" type="button">Пересчитать исходный план</button>
+        <form id="urgent">
+          <h2>Добавить срочный заказ</h2>
+          <div class="fields">
+            <label>Момент, мин<input name="time" type="number" min="0" max="400" value="70" required></label>
+            <label>Изделие<select name="product"><option>A</option><option>B</option><option selected>C</option><option>D</option></select></label>
+            <label>Обработка, мин<input name="duration" type="number" min="1" max="120" value="23" required></label>
+            <label>Срок, мин<input name="due" type="number" min="1" max="600" value="125" required></label>
+          </div>
+          <p class="small">Заказ получит высокий приоритет. Начатая работа сохраняется.</p>
+          <button class="primary" type="submit">Добавить и перепланировать</button>
+          <p class="small" id="status" role="status"></p>
+        </form>
+      </aside>
+      <section class="card schedule">
+        <div class="section-head"><div><h2 id="schedule-title">График работ</h2><p class="small" id="schedule-meta"></p></div><button class="outline" id="download" type="button">Скачать CSV</button></div>
+        <div id="kpis" class="kpis"></div>
+        <div class="legend"><span><i class="locked-key"></i>Зафиксировано</span><span><i class="urgent-key"></i>Срочный заказ</span><span><i class="setup-key"></i>Переналадка</span></div>
+        <div class="gantt-wrap"><div id="gantt" role="group" aria-label="Диаграмма Ганта"></div></div>
+        <p class="selection" id="details" aria-live="polite">Выберите заказ на графике, чтобы посмотреть его срок и нечёткий приоритет.</p>
+        <details id="before" hidden><summary>График до добавления заказа</summary><div class="gantt-wrap"><div id="previous"></div></div></details>
+        <h2 class="comparison-title">Сравнение методов на одном наборе заказов</h2>
+        <p class="small" id="comparison-meta"></p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Метод</th><th>Просрочено</th><th>Опоздание, мин</th><th>Переналадка, мин</th><th>Конец, мин</th></tr></thead>
+          <tbody id="comparison"></tbody>
+        </table></div>
+      </section>
+    </div>
+    <details class="card orders"><summary>Входные данные заказов</summary><div class="table-wrap"><table><thead><tr><th>Заказ</th><th>Изделие</th><th>Приоритет</th><th>Поступление</th><th>Обработка</th><th>Срок</th></tr></thead><tbody id="orders"></tbody></table></div></details>
+    <noscript>Для расчёта расписания включите JavaScript.</noscript>
+  </main>
+</body>
+</html>
